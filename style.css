@@ -1,0 +1,362 @@
+/* Reset */
+body{
+margin:0;
+padding:0;
+font-family:Arial, sans-serif;
+}
+
+section{
+padding:40px;
+}
+
+
+/* ================= NAVBAR ================= */
+
+nav{
+background:gray;
+padding:15px;
+position:fixed;
+width:100%;
+top:0;
+left:0;
+z-index:1000;
+
+display:flex;
+justify-content:flex-end;
+align-items:center;
+}
+
+/* hide checkbox */
+#menu-toggle{
+display:none;
+}
+
+/* hamburger icon */
+.menu-icon{
+display:none;
+font-size:30px;
+color:white;
+cursor:pointer;
+}
+
+/* menu list */
+nav ul{
+list-style:none;
+display:flex;
+justify-content:center;
+margin:0;
+padding:0;
+}
+
+nav ul li{
+margin:0 20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* close button */
+.close-btn{
+display:none;
+}
+
+
+/* ================= HERO SECTION ================= */
+
+.hero{
+height:100vh;
+width:100%;
+
+background:url("https://images.unsplash.com/photo-1515879218367-8466d910aaa4") no-repeat center center/cover;
+
+display:flex;
+
+justify-content:flex-start;
+align-items:flex-start;
+
+padding-top:100px;
+padding-left:80px;
+
+box-sizing:border-box;
+}
+
+.hero h1{
+font-size:80px;
+color:white;
+margin:0;
+}
+
+
+/* ================= TEAM ================= */
+
+#team{
+text-align:center;
+padding:60px 40px;
+}
+
+.team-container{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.team-container img{
+width:150px;
+height:150px;
+border-radius:50%;
+}
+
+
+/* ================= ABOUT ================= */
+
+
+
+/* ================= TECHNOLOGY CARDS ================= */
+
+#tech{
+padding:60px 40px;
+text-align:center;
+}
+
+.card-container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+width:220px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+button{
+background:red;
+color:white;
+border:none;
+padding:10px;
+width:100%;
+border-radius:5px;
+cursor:pointer;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer{
+background:plum;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+
+/* ================= MOBILE MENU ================= */
+
+@media(max-width:800px){
+
+/* show hamburger */
+.menu-icon{
+display:block;
+position:absolute;
+right:40px;
+top:10px;
+}
+
+/* fullscreen menu */
+nav ul{
+position:fixed;
+top:0;
+right:-100%;
+width:100%;
+height:100vh;
+background:#333;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+transition:0.4s;
+}
+
+/* show close button */
+.close-btn{
+display:block;
+position:absolute;
+top:20px;
+right:30px;
+font-size:30px;
+color:white;
+cursor:pointer;
+}
+
+/* open menu */
+#menu-toggle:checked ~ ul{
+right:0;
+}
+
+nav ul li{
+margin:20px 0;
+}
+
+nav ul li a{
+font-size:24px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+}
+
+.projects{
+display:flex;
+gap:20px;
+}
+
+.project{
+position:relative;
+width:300px;
+height:200px;
+overflow:hidden;
+border-radius:10px;
+}
+
+.project img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* text on image */
+.project-title{
+position:absolute;
+bottom:0;
+width:100%;
+background:rgba(0,0,0,0.6);
+color:white;
+text-align:center;
+padding:10px;
+font-size:18px;
+}
+.projects{
+display:flex;
+gap:30px;   /* space between images */
+justify-content:center;
+flex-wrap:wrap;
+}
+
+
+
+
+.card-img{
+height:140px;
+background-size:cover;
+background-position:center;
+border-radius:10px 10px 0 0;
+margin-bottom:10px;
+}
+
+/* images */
+.html-img{
+background-image:url("images/html.jpg");
+}
+
+.css-img{
+background-image:url("images/css.jpg");
+}
+
+.js-img{
+background-image:url("images/js.jpg");
+}
+
+.bootstrap-img{
+background-image:url("images/bootstrap.jpg");
+}
+
+
+
+/* ABOUT SECTION BOX */
+.about-box{
+background:gray;
+color:white;
+padding:20px;
+margin-top:20px;
+}
+
+/* PROJECT CONTAINER */
+.projects{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:20px;
+flex-wrap:wrap;
+}
+
+/* SINGLE PROJECT CARD */
+.project{
+position:relative;
+width:300px;
+height:180px;
+border-radius:10px;
+overflow:hidden;
+background:white;
+padding:15px;
+}
+
+/* IMAGE */
+.project img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:5px;
+}
+
+/* TEXT ON IMAGE */
+.project-title{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+background:rgba(0,0,0,0.7);
+color:white;
+text-align:center;
+padding:10px;
+font-size:18px;
+}
+
+
+
+.info-page{
+padding:50px;
+text-align:center;
+}
+
+.info-page h1{
+margin-bottom:20px;
+}
+
+.info-page p{
+max-width:700px;
+margin:auto;
+font-size:18px;
+line-height:1.6;
+}
+
+.read-btn{
+display:inline-block;
+margin-top:20px;
+padding:10px 20px;
+background:#007BFF;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
